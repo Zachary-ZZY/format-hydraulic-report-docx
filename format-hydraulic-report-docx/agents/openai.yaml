@@ -1,0 +1,4 @@
+interface:
+  display_name: "水工报告 Word 格式统一"
+  short_description: "编制水工报告正式提交版，统一目录、正文、题注、页眉和页码"
+  default_prompt: "用 $format-hydraulic-report-docx 编制水工报告正式提交版，生成两级目录和从正文开始的页码。"
